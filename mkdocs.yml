@@ -14,6 +14,11 @@ extra:
 nav:
   - LAUS Home: https://laus.snu.ac.kr
   - Courses: https://laus.snu.ac.kr/teaching
+  - 건축과 사회:
+      - 강의계획서: architecture-society/index.md
+      - 주차별계획: architecture-society/schedule.md
+      - Archive:
+        - 2026-1: https://bumjoon.notion.site/Architecture-Society-330cb7104c7144c79df44303366571b3?pvs=4
   - 도시와 주거:
       - 강의계획서: urbanism-housing/index.md
       - 주차별계획: urbanism-housing/schedule.md
